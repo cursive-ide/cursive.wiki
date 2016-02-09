@@ -1,5 +1,3 @@
-## IdeaVim issues
-
 While IdeaVim mostly works well with Cursive, there are some issues. I'm going to use this page to collect a list of problems and get some feedback, and then get in to try to fix some of the issues. Any other issues are welcome below, as well as input on how annoying they are. I don't use IdeaVim (or Vim) myself, so it's very difficult for me to judge the severity of these issues. Similarly, since I'm Vim-illiterate please add some steps to reproduce when describing a problem.
 
 ### Known problems:
