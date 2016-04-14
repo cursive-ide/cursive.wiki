@@ -54,3 +54,7 @@ An example .ideavimrc with a subset of the available actions mapped is shown bel
     
     " Evaluate sexp like in vim-fireplace
     map cpp :action :cursive.repl.actions/run-top-sexp<CR>
+    
+    " Force a single "parinference" when in paredit mode and reformat
+    map <leader>rp :action :cursive.actions.paredit/toggle<CR>:action :cursive.actions.paredit/toggle<CR>kj:action :cursive.actions.paredit/toggle<CR>:action ReformatCode<CR>
+
