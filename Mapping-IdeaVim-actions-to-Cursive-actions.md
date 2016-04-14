@@ -37,7 +37,7 @@ An example .ideavimrc with a subset of the available actions mapped is shown bel
     map <leader>k :action :cursive.actions.paredit/splice-killing-backwards<CR>
     map <leader>j :action :cursive.actions.paredit/splice-killing-forwards<CR>
 
-    "Slurp and barf
+    " Slurp and barf
     map <leader>l :action :cursive.actions.paredit/barf-forwards<CR> 
     map <leader>h :action :cursive.actions.paredit/slurp-forwards<CR>
     map <leader>L :action :cursive.actions.paredit/slurp-backwards<CR>
