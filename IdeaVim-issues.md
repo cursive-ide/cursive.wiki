@@ -8,7 +8,7 @@ While IdeaVim mostly works well with Cursive, there are some issues. I'm going t
 
 ### Hints & Tips:
 
-- You can map Cursive actions to some extent using `.ideavimrc`, see [#907](https://github.com/cursive-ide/cursive/issues/907). Feedback on how well this works or any problems with it would be great.
+- You can map Cursive actions to some extent using `.ideavimrc`, see [#907](https://github.com/cursive-ide/cursive/issues/907) and [here](https://github.com/cursive-ide/cursive/wiki/Mapping-IdeaVim-actions-to-Cursive-actions). Feedback on how well this works or any problems with it would be great.
 - If you can bring yourself to do it, retraining yourself to use `Ctrl-[` rather than `ESC` will generally make your life easier, both in IdeaVim and in other emulators.
 
 ### Outstanding questions:
