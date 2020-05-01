@@ -2,7 +2,7 @@ While IdeaVim mostly works well with Cursive, there are some issues. I'm going t
 
 ### Known problems:
 
-- In IntelliJ, ESC has a very strict meaning when used in toolwindows - it will jump from the toolwindow back to the previous editor. Since Cursive's REPL is in a toolwindow, this means that ESC does not switch modes when in the REPL editor. Note that this does not affect main editors, so if you tend to edit in your main file and then send that to the REPL this is probably not an issue for you. See also [#647](https://github.com/cursive-ide/cursive/issues/647) for a related problem.
+- In IntelliJ, ESC has a very strict meaning when used in toolwindows - it will jump from the toolwindow back to the previous editor. Since Cursive's REPL is in a toolwindow, this means that ESC does not switch modes when in the REPL editor. Note that this does not affect main editors, so if you tend to edit in your main file and then send that to the REPL this is probably not an issue for you. See also [#647](https://github.com/cursive-ide/cursive/issues/647) for a related problem. (**Edit:** As of IntelliJ 2019.3, this is now configurable and [#647](https://github.com/cursive-ide/cursive/issues/647) is obsolete).
 - Some of the Cursive keybindings interfere with Vim commands in Normal mode, see [#384](https://github.com/cursive-ide/cursive/issues/384). This might be a fairly easy problem to fix, if some communication can be added to allow Cursive to determine if IdeaVim is active and in normal mode.
 - The IdeaVim commands are not aware of sexp structure, see [#1249](https://github.com/cursive-ide/cursive/issues/1249).
 
