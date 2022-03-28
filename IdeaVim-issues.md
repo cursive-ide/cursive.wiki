@@ -14,7 +14,3 @@ While IdeaVim mostly works well with Cursive, there are some issues. I'm going t
 ### Outstanding questions:
 
 Would it be useful to have any sort of specific paredit functionality in Cursive apart from the above for use with IdeaVim?
-
-### Feature requests go here:
-
-- Parinfer (coming very soon)
